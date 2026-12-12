@@ -8,15 +8,40 @@
   <a href="https://github.com/harraz63/harraz63/blob/main/assets/Ahmed-Harraz-CV.pdf"><img src="https://img.shields.io/badge/CV-View%20PDF-5965DE?style=flat-square" alt="View Ahmed's CV" /></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/harraz63"><img src="https://komarev.com/ghpvc/?username=harraz63&amp;label=Visitors&amp;color=0e75b6&amp;style=flat-square" alt="GitHub profile visitors" /></a>
+</p>
+
 ## Hi, I'm Ahmed 👋
 
-**Backend Developer · Node.js · NestJS · TypeScript**
+I'm a backend developer based in **Cairo, Egypt**. I build APIs and real-time services with **Node.js, NestJS, and TypeScript** at **Penta-K**. Previously, I worked at **Travolic**.
 
-Based in Cairo, Egypt. I build secure APIs, modular backend services, and real-time systems, with a focus on authentication, payments, background jobs, and performance.
+## Selected work
 
-Currently a **Backend Developer at Penta-K**, previously at **Travolic**.
+### Mabeet · Property booking
 
-## Skills
+What happens when two guests try to book the same property? I helped build the logic that locks inventory rows during checkout. Guests can also retry a request without creating a second reservation.
+
+### Call99 · Automotive services
+
+I verified Paymob callbacks with HMAC signatures and built refund and reconciliation workflows. I also used BullMQ for jobs that need retries and Socket.IO for live tracking and chat.
+
+[Explore the Call99 development API in Swagger](https://back-dev-call99.penta-k.com/api/docs)
+
+### Ganzo · Online learning
+
+I moved video conversion into BullMQ workers running FFmpeg so teachers could finish uploading without waiting for processing. I used signed URLs to restrict access to private lessons.
+
+<details>
+<summary>More projects</summary>
+
+- **QR QAR** — I contributed to a 26-module backend for vehicle QR stickers, subscriptions, checkout, and commission wallets.
+- **Szissors** — Barber bookings, provider onboarding, and role-based access.
+- **SmartFix** — Home maintenance bookings, payments, and notifications.
+
+</details>
+
+## Tools I use
 
 | Area | Technologies |
 | --- | --- |
@@ -28,26 +53,6 @@ Currently a **Backend Developer at Penta-K**, previously at **Travolic**.
 | Notifications | Firebase FCM · Nodemailer |
 | DevOps & tools | Docker · Docker Compose · Jenkins · Git · Postman · Railway · Vercel |
 
-## Main project
-
-*These projects are maintained in private repositories. The summaries below highlight my backend contributions.*
-
-### Call99 — Automotive Services Marketplace
-
-A backend for car wash, roadside assistance, towing, and car rental, with Paymob payments, background workers, real-time tracking, and chat.
-
-**NestJS · TypeScript · PostgreSQL · TypeORM · Redis · BullMQ · Socket.IO · Paymob**
-
-[API documentation — Swagger (development)](https://back-dev-call99.penta-k.com/api/docs)
-
-## Other projects
-
-- **Ganzo Platform** — Education backend with courses, subscriptions, secure media, and chat.
-- **Szissors** — Barber booking backend with role-based access and provider onboarding.
-- **SmartFix** — Home maintenance backend with service bookings, payments, and notifications.
-
 ---
 
-**B.Sc. in Computer Science, Tanta University · 2026**
-
-[LinkedIn](https://www.linkedin.com/in/ahmed-harraz-b52197268/) · [Email](mailto:aharraz63hid@gmail.com)
+**B.Sc. in Computer Science · Tanta University · 2026**
